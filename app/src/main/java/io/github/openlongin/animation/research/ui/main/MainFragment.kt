@@ -1,33 +1,44 @@
 package io.github.openlongin.animation.research.ui.main
 
-import androidx.fragment.app.viewModels
+import android.content.Intent
 import android.os.Bundle
-import androidx.fragment.app.Fragment
-import android.view.LayoutInflater
 import android.view.View
-import android.view.ViewGroup
-
+import androidx.fragment.app.Fragment
+import androidx.fragment.app.viewModels
 import io.github.openlongin.animation.research.R
+import io.github.openlongin.animation.research.databinding.FragmentMainBinding
+import io.github.openlongin.animation.research.ui.main.example.layaair3.ExampleLayaAir3Activity
+import io.github.openlongin.animation.research.util.LogUtil
+import io.github.openlongin.animation.research.util.objectTag
 
-class MainFragment : Fragment() {
+class MainFragment : Fragment(R.layout.fragment_main) {
 
-    companion object {
-        fun newInstance() = MainFragment()
-    }
-
-    private val viewModel: MainViewModel by viewModels()
+    private val mObjectTag by lazy { objectTag(this@MainFragment) }
+    private lateinit var mViewBinding: FragmentMainBinding
+    private val mViewModel: MainViewModel by viewModels()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-
-        // TODO: Use the ViewModel
     }
 
-    override fun onCreateView(
-        inflater: LayoutInflater, container: ViewGroup?,
-        savedInstanceState: Bundle?
-    ): View {
-        return inflater.inflate(R.layout.fragment_main, container, false)
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+        mViewBinding = FragmentMainBinding.bind(view)
+
+        mViewBinding.LayaAir3.setOnClickListener {
+            directToExampleLayaAir3()
+        }
+    }
+
+    private fun directToExampleLayaAir3() {
+        val context = context
+        if (context == null) {
+            LogUtil.w { "$mObjectTag directToExampleLayaAir3 context is null" }
+            return
+        }
+
+        val intent = Intent(context, ExampleLayaAir3Activity::class.java)
+        context.startActivity(intent)
     }
 
 }
