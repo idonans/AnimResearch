@@ -14,6 +14,12 @@
         android:padding="15dp">
 
         <Button
+            android:id="@+id/AndroidAnimationDrawable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/example_android_animation_drawable" />
+
+        <Button
             android:id="@+id/LayaAir3"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

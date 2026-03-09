@@ -19,6 +19,7 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity android:name="io.github.openlongin.animation.research.ui.main.example.androidanim.ExampleAndroidAnimActivity" />
         <activity android:name="io.github.openlongin.animation.research.ui.main.example.layaair3.ExampleLayaAir3Activity" />
     </application>
 

@@ -7,6 +7,7 @@ import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
 import io.github.openlongin.animation.research.R
 import io.github.openlongin.animation.research.databinding.FragmentMainBinding
+import io.github.openlongin.animation.research.ui.main.example.androidanim.ExampleAndroidAnimActivity
 import io.github.openlongin.animation.research.ui.main.example.layaair3.ExampleLayaAir3Activity
 import io.github.openlongin.animation.research.util.LogUtil
 import io.github.openlongin.animation.research.util.objectTag
@@ -25,9 +26,22 @@ class MainFragment : Fragment(R.layout.fragment_main) {
         super.onViewCreated(view, savedInstanceState)
         mViewBinding = FragmentMainBinding.bind(view)
 
+        mViewBinding.AndroidAnimationDrawable.setOnClickListener {
+            directToExampleAndroidAnimationDrawable()
+        }
         mViewBinding.LayaAir3.setOnClickListener {
             directToExampleLayaAir3()
         }
+    }
+
+    private fun directToExampleAndroidAnimationDrawable() {
+        val context = context
+        if (context == null) {
+            LogUtil.w { "$mObjectTag directToExampleAndroidAnimationDrawable context is null" }
+            return
+        }
+        val intent = Intent(context, ExampleAndroidAnimActivity::class.java)
+        context.startActivity(intent)
     }
 
     private fun directToExampleLayaAir3() {
@@ -40,5 +54,6 @@ class MainFragment : Fragment(R.layout.fragment_main) {
         val intent = Intent(context, ExampleLayaAir3Activity::class.java)
         context.startActivity(intent)
     }
+
 
 }
