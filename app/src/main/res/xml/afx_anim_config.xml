@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AnimFrameConfig xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:bottom="@dimen/example_frame_height"
+    android:left="0dp"
+    android:right="@dimen/example_frame_width"
+    android:startDelay="0"
+    android:top="0dp"
+    app:animFrameAssetsFileList="@array/afx_anim_config_example_frames"
+    app:animFrameAssetsPath="example_frames"
+    app:animFrameRate="60"
+    app:animFrameType="ASSETS" />

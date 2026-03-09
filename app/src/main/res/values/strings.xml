@@ -1,6 +1,7 @@
 <resources>
     <string name="app_name">AnimResearch</string>
     <string name="example_android_animation_drawable">Android Animation Drawable</string>
+    <string name="example_afx">Afx</string>
     <string name="example_layaair3">Laya Air3</string>
     <string name="example_start_animation">start animation</string>
     <string name="example_stop_animation">stop animation</string>
