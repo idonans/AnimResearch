@@ -11,6 +11,8 @@ constraintlayout = "2.2.1"
 lifecycleLivedataKtx = "2.10.0"
 lifecycleViewmodelKtx = "2.10.0"
 fragmentKtx = "1.8.9"
+player = "3.1.2"
+appcontext = "2.2.4"
 
 [libraries]
 afx = { module = "io.github.openlongin.afx:afx", version.ref = "afx" }
@@ -24,6 +26,8 @@ androidx-constraintlayout = { group = "androidx.constraintlayout", name = "const
 androidx-lifecycle-livedata-ktx = { group = "androidx.lifecycle", name = "lifecycle-livedata-ktx", version.ref = "lifecycleLivedataKtx" }
 androidx-lifecycle-viewmodel-ktx = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-ktx", version.ref = "lifecycleViewmodelKtx" }
 androidx-fragment-ktx = { group = "androidx.fragment", name = "fragment-ktx", version.ref = "fragmentKtx" }
+player = { module = "io.github.openlongin.ffa.player:player", version.ref = "player" }
+appcontext = { module = "io.github.idonans.appcontext:appcontext", version.ref = "appcontext" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

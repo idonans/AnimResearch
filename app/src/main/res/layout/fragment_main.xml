@@ -26,6 +26,12 @@
             android:text="@string/example_afx" />
 
         <Button
+            android:id="@+id/Ffa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/example_ffa" />
+
+        <Button
             android:id="@+id/LayaAir3"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
